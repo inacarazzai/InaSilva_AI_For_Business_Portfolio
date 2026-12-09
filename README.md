@@ -21,7 +21,7 @@ These projects taught me to choose evaluation metrics based on the decision a mo
 
 ## AI Statement<br>
 
-I used ChatGPT to clarify concepts, troubleshoot Python code in Google Colab, and revise explanations in my notebooks. For example, I used it to better understand explained variance in PCA, early stopping in neural networks, and how to interpret classification errors in a confusion matrix. I ran the code, reviewed the outputs, and checked that my explanations reflected the results shown in the notebooks.<br>
+I used AI to clarify concepts, troubleshoot Python code in Google Colab, and revise explanations in my notebooks. For example, I used it to better understand explained variance in PCA, early stopping in neural networks, and how to interpret classification errors in a confusion matrix. I ran the code, reviewed the outputs, and checked that my explanations reflected the results shown in the notebooks.<br>
 
 ## Projects Completed in This Course<br>
 
